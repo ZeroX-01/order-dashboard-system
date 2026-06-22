@@ -11,7 +11,7 @@ else
 fi
 
 # Find the basedir
-BASEDIR=$(dirname "$0")/..
+BASEDIR=$(cd "$(dirname "$0")" && pwd)
 
 # Maven Wrapper JAR path
 MAVEN_WRAPPER_JAR="$BASEDIR/.mvn/wrapper/maven-wrapper.jar"

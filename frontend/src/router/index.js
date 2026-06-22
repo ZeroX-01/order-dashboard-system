@@ -15,6 +15,11 @@ const routes = [
     path: '/import',
     name: 'DataImport',
     component: () => import('../views/DataImport.vue')
+  },
+  {
+    path: '/anomaly',
+    name: 'AnomalyCenter',
+    component: () => import('../views/AnomalyCenter.vue')
   }
 ]
 

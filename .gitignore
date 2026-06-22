@@ -1,9 +1,9 @@
 # Java / Maven
 backend/target/
-backend/.mvn/wrapper/maven-wrapper.jar
 *.class
 *.jar
 *.war
+!backend/.mvn/wrapper/maven-wrapper.jar
 
 # Node / Vue
 frontend/node_modules/
